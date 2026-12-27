@@ -1,0 +1,184 @@
+Tool.Select	Select · 1	Выделение · 1
+Tool.Pen	Pen · 2	Карандаш · 2
+Tool.Eraser	Eraser · 3	Ластик · 3
+Tool.Knife	Knife · 4	Нож · 4
+Tool.PitchPoint	Pitch point · 5	Точка высоты · 5
+Tool.DrawPitch	Draw pitch · Shift+1	Рисовать высоту · Shift+1
+Tool.PitchLine	Pitch line · Shift+2	Линия высоты · Shift+2
+Tool.PitchSCurve	S curve · Shift+3	S-кривая · Shift+3
+Tool.PitchSineWave	Sine wave · Shift+4	Синусоида · Shift+4
+Tool.PitchSmoothen	Smooth pitch · Shift+5	Сгладить высоту · Shift+5
+Tool.PenName	Pen	Карандаш
+Tool.PenPlus	Pen plus	Карандаш+
+Controls.OverwritePitch	Overwrite pitch	Перезаписывать высоту
+Controls.ShowVibrato	Show vibrato	Показывать вибрато
+Controls.ShowPitchPoints	Show pitch points	Показывать точки высоты
+Controls.ShowFinalPitch	Show final pitch	Показывать итоговую высоту
+Controls.ShowPhonemes	Phonemes	Фонемы
+Controls.ShowExpressions	Expressions	Параметры
+Controls.ShowGhostNotes	Ghost notes	Призрачные ноты
+Controls.SnapOff	Off	Выкл.
+Controls.Ph	Ph	Ф
+Controls.RemoveTempo	Remove tempo change	Удалить изменение темпа
+Controls.AddTempo	Add tempo change	Добавить изменение темпа
+Controls.RemoveMeter	Remove time signature	Удалить размер
+Arr.AudioTrack	Audio track	Аудиотрек
+Piano.PreparingPreview	Preparing keyboard voice preview…	Подготовка голосового предпросмотра клавиатуры…
+Piano.SnapPrevious	Snap to previous note	Привязать к предыдущей ноте
+Piano.SineInOut	Sine in/out	Синус вход/выход
+Piano.Linear	Linear	Линейно
+Piano.SineIn	Sine in	Синус на входе
+Piano.SineOut	Sine out	Синус на выходе
+Piano.Spline	Spline	Сплайн
+Piano.DeletePoint	Delete point	Удалить точку
+Piano.Copy	Copy	Копировать
+Piano.Cut	Cut	Вырезать
+Piano.PasteAtPlayhead	Paste at playhead	Вставить у курсора
+Piano.DeleteNotes	Delete notes	Удалить ноты
+Piano.AddNote	Add note	Добавить ноту
+Piano.ResetPitchPoints	Reset pitch points	Сбросить точки высоты
+Piano.Vibrato	Vibrato	Вибрато
+Piano.Standard	Standard	Стандартное
+Expr.ChooseIndexedPhoneme	Choose the indexed phoneme expression to edit	Выберите параметр фонемы с нужным индексом
+Expr.SelectCurveRange	Select curve range	Выделить участок кривой
+Expr.DrawCurve	Draw curve	Рисовать кривую
+Expr.DrawLine	Draw line	Рисовать линию
+Expr.ResetCurve	Reset curve	Сбросить кривую
+Expr.StretchVertically	Stretch vertically	Растянуть по вертикали
+Expr.StretchHorizontally	Stretch horizontally	Растянуть по горизонтали
+Expr.ShiftVertically	Shift vertically	Сдвинуть по вертикали
+Expr.ShiftHorizontally	Shift horizontally	Сдвинуть по горизонтали
+Upd.Title	Updates	Обновления
+Upd.InstalledVersion	Installed version: {}	Установленная версия: {}
+Upd.Idle	Check for the newest Freeloid+ release.	Проверить наличие новой версии Freeloid+.
+Upd.Checking	Checking for updates…	Проверка обновлений…
+Upd.UpToDate	You're using the latest version ({}).	У вас установлена последняя версия ({}).
+Upd.Available	Version {} is available.	Доступна версия {}.
+Upd.InstalledNew	Installed: {}. New build: {}.	Установлено: {}. Новая сборка: {}.
+Upd.Download	Download update	Скачать обновление
+Upd.ReleaseNotes	Release notes	Описание выпуска
+Upd.CouldNotCheck	Could not check for updates.	Не удалось проверить обновления.
+Upd.CheckInternet	Check your internet connection and try again.	Проверьте подключение к интернету и попробуйте снова.
+Upd.CheckButton	Check for updates	Проверить обновления
+Upd.Close	Close	Закрыть
+Upd.StatusAvailable	Update available: Freeloid+ {}	Доступно обновление: Freeloid+ {}
+Upd.StatusUpToDate	Freeloid+ is up to date (version {})	Установлена последняя версия Freeloid+ ({})
+Upd.StatusCheckFailed	Update check failed	Не удалось проверить обновления
+Upd.StatusDownloadPage	Could not open download page: {}	Не удалось открыть страницу загрузки: {}
+Upd.StatusReleasePage	Could not open release page: {}	Не удалось открыть страницу описания выпуска: {}
+Upd.StatusChecking	Checking for updates…	Проверка обновлений…
+Upd.WorkerStopped	update check worker stopped	Фоновый процесс проверки обновлений остановился
+Upd.EmptyDownloadUrl	update response has an empty download URL	Сервер обновлений вернул пустую ссылку на загрузку
+Upd.UnsupportedDownloadUrl	update response has an unsupported download URL	Сервер обновлений вернул неподдерживаемую ссылку на загрузку
+Upd.InvalidResponse	invalid update response: {}	Некорректный ответ сервера обновлений: {}
+Upd.ClientFailed	could not create HTTP client: {}	Не удалось создать HTTP-клиент: {}
+Upd.NetworkError	network error: {}	Сетевая ошибка: {}
+Upd.HttpStatus	server returned HTTP {}	Сервер вернул HTTP {}
+Upd.ReadResponse	could not read response: {}	Не удалось прочитать ответ: {}
+Upd.RefuseNonHttp	refusing to open a non-HTTP URL	Отказ открывать ссылку не по HTTP(S)
+Main.DefaultStatus	Create a track or select a singer for an existing track	Создайте дорожку или выберите певца для существующей дорожки
+Main.SlowFrame	Freeloid+ slow UI frame: total={:.1}ms background={:.1}ms arrangement={:.1}ms piano={:.1}ms other={:.1}ms tracks={} parts={} notes={}	Freeloid+: медленный кадр UI: всего={:.1}мс фон={:.1}мс аранжировка={:.1}мс пиано-ролл={:.1}мс прочее={:.1}мс дорожек={} партий={} нот={}
+Main.NewProject	New project	Новый проект
+Main.Undo	Undo	Отменить
+Main.Redo	Redo	Повторить
+Main.TrackNotAvailable	Track is not available	Дорожка недоступна
+Main.EngineNotInstalled	Voice engine is not installed: {}	Голосовой движок не установлен: {}
+Main.TrackCreated	Track created with {}	Дорожка создана с движком {}
+Main.AudioTrackNoVoice	Audio tracks cannot have a voice assigned	Аудиодорожке нельзя назначить голос
+Main.AssignedAll	Assigned {} to all {} tracks	Голос {} назначен всем дорожкам: {}
+Main.AssignedSelected	Assigned {} to the selected track	Голос {} назначен выбранной дорожке
+Main.PlayingSamples	Playing • {} voicebank samples	Воспроизведение • сэмплов голосовой базы: {}
+Main.PlayingDetail	Playing • {} bank samples • {} • preview on {} notes	Воспроизведение • сэмплов: {} • {} • предпросмотр на нотах: {}
+Main.SampleReadErrors	{} sample read errors: {}	Ошибок чтения сэмплов: {}: {}
+Main.CheckWavFiles	check the voicebank WAV files	проверьте WAV-файлы голосовой базы
+Main.UnmatchedLyric	unmatched lyric: {}	не найдено соответствие для слога: {}
+Main.RenderingVoicePhrases	Rendering voice phrases…	Подготовка вокальных фраз…
+Main.StoppingOutdatedVoiceRender	Stopping outdated voice render…	Остановка устаревшего рендеринга голоса…
+Main.PlaybackStopped	Playback stopped	Воспроизведение остановлено
+Main.VoiceRenderWorkerPanicked	Voice render worker panicked	Фоновый рендеринг голоса завершился с паникой
+Main.OpeningFoldersUnsupported	Opening folders is not supported on this platform	Открытие папок не поддерживается на этой платформе
+Main.Crash	Freeloid+ crashed:\n{}	Аварийное завершение Freeloid+:\n{}
+Main.StartupFailed	Freeloid+ failed to start:\n{}	Freeloid+ не удалось запустить:\n{}
+Main.StartupFailedLog	Freeloid+ failed to start: {}	Freeloid+ не удалось запустить: {}
+Main.InputMustBeProject	Input must be a project file	Входной файл должен быть файлом проекта
+Main.ProjectHasNoTracks	Project has no tracks	В проекте нет дорожек
+Main.Usage	Usage: freeloid --render <project> <voicebank> <output.wav> [track-number]	Использование: freeloid --render <проект> <голосовая_база> <выходной_файл.wav> [номер_дорожки]
+Main.InvalidTrackNumber	Invalid track number: {}	Некорректный номер дорожки: {}
+Main.TrackNumberRange	Track number must be between 1 and {}	Номер дорожки должен быть от 1 до {}
+Main.DefaultDocumentName	New Project.loid	Новый проект.loid
+Main.DefaultProjectName	Freeloid+ • First Song	Freeloid+ • Первая песня
+App.TrackNameDefault	Track 1	Дорожка 1
+App.VoicePartDefault	Voice Part	Вокальная партия
+App.VoicePartDefault1	Voice Part 1	Вокальная партия 1
+App.LeadVocal	Lead Vocal	Основной вокал
+App.Verse	Verse	Куплет
+App.Harmony	Harmony	Гармония
+App.Backing	Backing	Подпевка
+App.Bass	Bass	Бас
+App.LowLine	Low line	Нижняя линия
+App.UnsupportedFileType	Unsupported file type .{}: {}	Неподдерживаемый тип файла .{}: {}
+Banks.VoicebanksAvailable	{} voicebanks available	Доступно голосовых баз: {}
+Banks.SynthVScanStopped	SynthV voice scan stopped unexpectedly	Сканирование голосов SynthV неожиданно остановилось
+Banks.V6ScanStopped	VOCALOID6 voice scan stopped unexpectedly	Сканирование голосов VOCALOID6 неожиданно остановилось
+Banks.WaitV6Import	Wait for the current VOCALOID6 import to finish	Дождитесь окончания текущей установки голоса VOCALOID6
+Banks.WaitSynthVImport	Wait for the current SynthV import to finish	Дождитесь окончания текущей установки голоса SynthV
+Banks.ImportingV6	Unpacking and checking VOCALOID6 voice…	Распаковка и проверка голоса VOCALOID6…
+Banks.UnpackSynthV	Unpacking and checking SynthV voice…	Распаковка и проверка голоса SynthV…
+Banks.V6ModelMissing	Installed VOCALOID6 voice model is missing	Установленная модель голоса VOCALOID6 не найдена
+Banks.SynthVModelMissing	Installed SynthV voice model is missing	Установленная модель голоса SynthV не найдена
+Banks.V6Installed	VOCALOID6 voice installed: {}. Select it in the voice list.	Голос VOCALOID6 установлен: {}. Выберите его в списке голосов.
+Banks.CouldNotImportV6	Could not import VOCALOID6 voice: {}	Не удалось импортировать голос VOCALOID6: {}
+Banks.SynthVInstalled	SynthV voice installed: {}. Select it in the voice list.	Голос SynthV установлен: {}. Выберите его в списке голосов.
+Banks.CouldNotImportSynthV	Could not import SynthV voice: {}	Не удалось импортировать голос SynthV: {}
+Banks.VoiceRenderComplete	Voice rendering complete	Рендеринг голоса завершён
+Banks.VoiceRenderFailed	Voice render failed: {}	Ошибка рендеринга голоса: {}
+Banks.VoiceRenderStopped	Voice render worker stopped unexpectedly	Фоновый рендеринг голоса неожиданно остановился
+Banks.CouldNotInspectVoice	Could not inspect voice settings: {}	Не удалось получить параметры голоса: {}
+Banks.VoiceSettingsStopped	Voice settings scan stopped unexpectedly	Сканирование параметров голоса неожиданно остановилось
+Banks.ScanningVoicebanks	Scanning voicebanks	Сканирование голосовых баз
+Banks.ImportingVoicebank	Importing voicebank…	Установка голосовой базы…
+Banks.StartingVoicebankImport	Starting voicebank import	Запуск установки голосовой базы
+Banks.FinishingInstall	Finishing installation	Завершение установки
+Banks.IndexingVoicebank	Indexing voicebank folder	Индексация папки голосовой базы
+Banks.VoicebankZip	Voicebank ZIP	Архив голосовой базы (ZIP)
+Banks.V6Zip	VOCALOID6 voicebank ZIP	Архив голоса VOCALOID6 (ZIP)
+Banks.VoicebankImportFailed	Voicebank import failed: {}	Ошибка импорта голосовой базы: {}
+Banks.VoicebankWorkerStopped	Voicebank import worker stopped unexpectedly	Фоновый импорт голосовой базы неожиданно остановился
+Banks.ImportedName	Imported {} • {} usable voice samples	Импортировано: {} • пригодных сэмплов: {}
+Banks.ImportedNoAliases	Imported {}, but no usable oto.ini aliases were found	Импортировано: {}, но пригодных алиасов в oto.ini не найдено
+Banks.InstalledName	{} is installed. Select it in the voice list.	{} уже установлен. Выберите его в списке голосов.
+Banks.LoadedAliases	Loaded {} • {} usable aliases. Select it in the voice list	Загружено: {} • пригодных алиасов: {}. Выберите голос в списке
+Banks.CouldNotLoadFolder	Could not load voicebank folder: {}	Не удалось загрузить папку голосовой базы: {}
+Banks.WaitVoicebankTask	Wait for the current voicebank task to finish	Дождитесь окончания текущей операции с голосовыми базами
+Banks.WaitVoicebankDelete	Wait for the current voicebank deletion to finish	Дождитесь окончания удаления голосовой базы
+Banks.DeletingFolder	Deleting voicebank folder {}…	Удаление папки голосовой базы {}…
+Banks.DeletedFolder	Deleted voicebank folder {}	Папка голосовой базы удалена: {}
+Banks.CouldNotDeleteFolder	Could not delete {}: {}	Не удалось удалить {}: {}
+Banks.DeleteWorkerStopped	Voicebank deletion worker stopped unexpectedly	Фоновое удаление голосовой базы неожиданно остановилось
+Banks.DeleteRefused	Deletion cancelled: the folder is outside the installed voicebanks directory.	Удаление отменено: папка не входит в каталог установленных голосовых баз.
+Banks.V6ImportInterrupted	VOCALOID6 installation interrupted: the background process failed.	Установка VOCALOID6 прервана: фоновый процесс завершился с ошибкой.
+Banks.SynthVImportInterrupted	SynthV installation interrupted: the background process failed.	Установка SynthV прервана: фоновый процесс завершился с ошибкой.
+Banks.BounceWorkerStopped	Bounce worker stopped unexpectedly	Фоновый экспорт неожиданно остановился
+Kbd.PreviewWorkerStopped	Keyboard voice preview worker stopped unexpectedly	Фоновый предпросмотр голоса клавиатуры неожиданно остановился
+Kbd.Preview	Keyboard voice preview: {}	Предпросмотр голоса клавиатуры: {}
+Assets.PortraitSaveFailed	Could not save singer portrait {}: {}	Не удалось сохранить портрет певца {}: {}
+Err.EngineNotInstalled	Voice engine is not installed: {}	Голосовой движок не установлен: {}
+Err.NoAudioDevice	No audio output device is available	Нет доступного устройства вывода звука
+Err.NoAudioAfterPosition	No audio after this position	В этой позиции нет звука
+Err.UnsupportedSampleFormat	Unsupported audio sample format: {}	Неподдерживаемый формат аудиосэмплов: {}
+Err.WavLimit	WAV export is limited to ten minutes	Экспорт WAV ограничен десятью минутами
+Err.NoAudibleNotes	There are no audible notes in the arrangement	В аранжировке нет слышимых нот
+Err.UnsupportedFileType	Unsupported file type .{}: {}	Неподдерживаемый тип файла .{}: {}
+Err.InvalidAudio	Invalid audio file: {}	Повреждённый аудиофайл: {}
+Err.CouldNotOpenAudio	Could not open audio: {}	Не удалось открыть аудио: {}
+Err.CouldNotProbeAudio	Could not probe audio: {}	Не удалось распознать аудио: {}
+Err.CouldNotCreateDecoder	Could not create audio decoder: {}	Не удалось создать аудиодекодер: {}
+Err.CouldNotDecodeAudio	Could not decode audio packet: {}	Не удалось декодировать аудиопакет: {}
+Err.CouldNotReadAudioPacket	Could not read audio packet: {}	Не удалось прочитать аудиопакет: {}
+Err.CouldNotReadAudio	Could not read audio: {}	Не удалось прочитать аудио: {}
+Err.AudioNoSamples	Audio file contains no samples	Аудиофайл не содержит сэмплов
+Err.AudioNoCodec	Audio track has no codec parameters	Аудиодорожка не содержит параметров кодека
+Err.AudioNoSampleRate	Audio track has no sample rate	Аудиодорожка не содержит частоты дискретизации
+Err.AudioNoChannels	Audio track has no channel layout	Аудиодорожка не содержит разметки каналов
+Err.UpdateCheckFailed	Update check failed	Не удалось проверить обновления
+Err.OpenDownloadPage	Could not open download page: {}	Не удалось открыть страницу загрузки: {}

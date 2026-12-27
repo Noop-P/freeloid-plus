@@ -1,0 +1,238 @@
+App.File	File	Файл
+App.Edit	Edit	Правка
+App.Project	Project	Проект
+App.Tools	Tools	Инструменты
+App.Help	Help	Справка
+App.Lyrics	Lyrics	Текст
+App.NewProjectMenu	New project                 Ctrl+N	Новый проект                 Ctrl+N
+App.OpenProjectMenu	Open project…                 Ctrl+O	Открыть проект…                 Ctrl+O
+App.SaveProjectMenu	Save project...                 Ctrl+S	Сохранить проект...                 Ctrl+S
+App.ImportVocalMenu	Import any vocal synth format...	Импорт любого формата вокального синтеза...
+App.ExportVocalMenu	Export any vocal synth format...	Экспорт в любой формат вокального синтеза...
+App.ImportAudioMenu	Import audio…	Импорт аудио…
+App.UndoMenu	Undo                         Ctrl+Z	Отменить                         Ctrl+Z
+App.RedoMenu	Redo                         Ctrl+Y	Повторить                         Ctrl+Y
+App.DeleteNotesMenu	Delete notes                       Del	Удалить ноты                       Del
+App.VoicebanksMenu	Voicebanks and singers…	Голоса и певцы…
+App.Version	Freeloid+ · version {}	Freeloid+ · версия {}
+App.FreeEditor	Free vocal synth editor	Бесплатный редактор синтеза вокала
+App.CheckUpdatesMenu	Check for updates…	Проверить обновления…
+App.SeekStart	Seek to start	В начало
+App.PlayPauseTip	Play or pause · Space	Воспроизвести или поставить на паузу · Пробел
+App.StopTip	Stop	Остановить
+App.SeekEnd	Seek to end	В конец
+App.LoopTip	Loop	Повтор
+App.MetronomeTip	Metronome	Метроном
+App.FollowNotes	Follow notes	Следовать за нотами
+App.FollowNotesTip	Keep the playhead at the left edge and follow notes vertically	Держать курсор воспроизведения у левого края и следить за нотами по вертикали
+App.Position	Position	Позиция
+App.Tempo	Tempo	Темп
+App.TrackSettingsTip	Track settings	Настройки дорожки
+App.BounceTip	Bounce to files	Экспорт в файл
+App.SelectSinger	Select singer	Выбор певца
+App.Close	Close	Закрыть
+App.ChooseEngine	Choose a voice engine	Выберите голосовой движок
+App.EngineNotReady	{} engine is not ready yet	Движок {} ещё не готов
+App.Selection	Selection	Назначение
+App.AllTracks	All tracks	Все дорожки
+App.AllTracksTip	Apply the selected voice to existing tracks	Назначить выбранный голос существующим дорожкам
+App.OverrideEngine	Override engine	Сменить движок
+App.OverrideEngineTip	Change every voice track to the selected voice engine	Переключить все вокальные дорожки на выбранный движок
+App.InstalledVoicebanks	Installed voicebanks	Установленные голосовые базы
+App.DropZipHere	Drop a ZIP here, or import one from disk.	Перетащите сюда ZIP-архив или установите его с диска.
+App.SingerFallback	Singer	Певец
+App.OpenFolder	Open folder	Открыть папку
+App.Delete	Delete	Удалить
+App.SynthVVoice	SynthV voice	Голос SynthV
+App.SynthVVoicesNote	Voices are loaded in process. Native families show their runtime status.	Голоса загружаются в процесс приложения; для встроенных семейств показано состояние.
+App.V6Voice	VOCALOID6 voice	Голос VOCALOID6
+App.V6VoicesNote	Installed VOCALOID6 voicebanks. Drop a ZIP here to import.	Установленные голосовые базы VOCALOID6. Перетащите ZIP-архив сюда для установки.
+App.SynthVVoiceModel	SynthV voice model	Модель голоса SynthV
+App.V6Voicebank	VOCALOID6 voicebank	Голосовая база VOCALOID6
+App.InstallVoicebankZip	Install voicebank ZIP…	Установить голосовую базу (ZIP)…
+App.InstallVoicebankSvpk	Install voicebank SVPK…	Установить голос SynthV (SVPK)…
+App.CouldNotOpenFolder	Could not open folder: {}	Не удалось открыть папку: {}
+App.OpenedFolder	Opened {}	Открыто: {}
+App.ExportFormat	Export format	Формат экспорта
+App.ExportToFormat	Export to a vocal synth format	Экспорт в формат вокального синтезатора
+App.PopularFormats	Popular formats	Популярные форматы
+App.OtherFormats	Other formats	Другие форматы
+App.InstallingV6	Installing VOCALOID6 voice	Установка голоса VOCALOID6
+App.InstallingV6Note	Installing and validating VOCALOID6 voice…	Установка и проверка голоса VOCALOID6…
+App.InstallingSynthV	Installing SynthV voice	Установка голоса SynthV
+App.InstallingSynthVNote	Installing and validating SynthV voice…	Установка и проверка голоса SynthV…
+App.InstallingVoicebank	Installing voicebank	Установка голосовой базы
+App.DropFilesOverlay	Drop files here to import them one by one	Перетащите файлы сюда — они будут импортированы по одному
+App.ImportMidi	Import MIDI	Импорт MIDI
+App.ImportProjectFile	Import project file	Импорт файла проекта
+App.HowImportMidi	How would you like to import this MIDI file?	Как импортировать этот MIDI-файл?
+App.HowUseFile	How would you like to use this file?	Как использовать этот файл?
+App.CreateNewTracks	Create new tracks	Создать новые дорожки
+App.OpenAsNewProject	Open as new project	Открыть как новый проект
+App.Cancel	Cancel	Отмена
+App.ProjectImportCancelled	Project import cancelled	Импорт проекта отменён
+App.RenderingAudio	Rendering audio...	Подготовка звука…
+App.PreviewFinished	Preview finished	Воспроизведение завершено
+App.PhraseRenderFailed	Voice phrase render failed: {}	Ошибка рендеринга вокальной фразы: {}
+App.TrackSettings	Track settings	Настройки дорожки
+App.ClosePanelTip	Close panel	Закрыть панель
+App.GeneralSettings	General settings	Основные настройки
+App.Mute	Mute	Без звука
+App.Solo	Solo	Соло
+App.Level	Level	Громкость
+App.Pan	Pan	Панорама
+App.SelectedPart	Selected part	Выбранная партия
+App.Name	Name	Название
+App.Start	Start	Начало
+App.TicksSuffix	 ticks	 тиков
+App.FitLengthToBars	Fit length to bars	Длина по тактам
+App.AutoLength	Automatic length: {} ticks	Автоматическая длина: {} тиков
+App.Length	Length	Длина
+App.VoiceSettings	Voice settings	Настройки голоса
+App.SelectVoice	Select voice…	Выбрать голос…
+App.ChooseEngineForVoice	Choose an engine to configure voice settings	Выберите движок, чтобы настроить параметры голоса
+App.SelectOption	Select…	Выберите…
+App.EnterValue	Enter a value	Введите значение
+App.Clear	Clear	Очистить
+App.CustomPhonemizer	Custom phonemizer	Другой фонемайзер
+App.SelectedAudioPart	Selected audio part	Выбранный аудиофрагмент
+App.SourceLabel	Source: {}	Источник: {}
+App.SourceAvailable	Source file available	Исходный файл доступен
+App.SourceMissing	Source file missing	Исходный файл отсутствует
+App.SourceOffset	Source offset	Смещение в источнике
+App.SourceDurationUnknown	Source duration is unknown; trim bounds are not enforced.	Длительность источника неизвестна; границы обрезки не ограничиваются.
+App.TrimFromEnd	Trim from end	Обрезка с конца
+App.FadeIn	Fade in	Затухание в начале
+App.FadeOut	Fade out	Затухание в конце
+App.SelectedNote	Selected note	Выбранная нота
+App.Lyric	Lyric	Слог
+App.PhonemeAliasOverride	Phoneme alias override	Переопределение алиаса фонемы
+App.UseTrackPhonemizer	Use track phonemizer	Фонемайзер дорожки
+App.FirstPhonemeAttributes	First phoneme attributes	Параметры первой фонемы
+App.Consonant	Consonant	Согласная
+App.Volume	Volume	Громкость
+App.Alternate	Alternate	Альтернатива
+App.ToneShift	Tone shift	Сдвиг тона
+App.DefaultVoice	Default voice	Голос по умолчанию
+App.PhonemeTiming	Phoneme timing	Тайминг фонемы
+App.Offset	Offset	Смещение
+App.Preutterance	Preutterance	Предуттер
+App.Overlap	Overlap	Перекрытие
+App.Attack	Attack	Атака
+App.Release	Release	Затухание
+App.Alias	Alias	Алиас
+App.PositionLabel	Position	Позиция
+App.PhonemeAttributes	Phoneme attributes	Параметры фонемы
+App.BrowseVoicebankAliases	Browse voicebank aliases…	Просмотр алиасов голосовой базы…
+App.Pitch	Pitch	Высота
+App.StartInPart	Start in part	Начало в партии
+App.FinePitch	Fine pitch	Точная высота
+App.CentsSuffix	 cents	 центов
+App.SelectNoteHint	Select a note to edit its lyric, pitch, position, and length.	Выберите ноту, чтобы изменить её слог, высоту, позицию и длину.
+App.PhonemeDots	Phoneme {} · {}	Фонема {} · {}
+App.IndexedPhonemePrefix	Phoneme 	Фонема 
+App.IndexedPhonemeSuffix	 index	 с индексом
+App.ChooseIndexedPhoneme	Choose the indexed phoneme expression to edit	Выберите параметр фонемы с нужным индексом
+App.SelectCurveRange	Select curve range	Выделить участок кривой
+App.DrawCurve	Draw curve	Рисовать кривую
+App.DrawLine	Draw line	Рисовать линию
+App.ResetCurve	Reset curve	Сбросить кривую
+App.StretchVertically	Stretch vertically	Растянуть по вертикали
+App.StretchHorizontally	Stretch horizontally	Растянуть по горизонтали
+App.ShiftVertically	Shift vertically	Сдвинуть по вертикали
+App.ShiftHorizontally	Shift horizontally	Сдвинуть по горизонтали
+App.SnapPrevious	Snap to previous note	Привязать к предыдущей ноте
+App.SineInOut	Sine in/out	Синус вход/выход
+App.Linear	Linear	Линейно
+App.SineIn	Sine in	Синус на входе
+App.SineOut	Sine out	Синус на выходе
+App.Spline	Spline	Сплайн
+App.DeletePoint	Delete point	Удалить точку
+App.Copy	Copy	Копировать
+App.Cut	Cut	Вырезать
+App.PasteAtPlayhead	Paste at playhead	Вставить у курсора
+App.DeleteNotes	Delete notes	Удалить ноты
+App.AddNote	Add note	Добавить ноту
+App.ResetPitchPoints	Reset pitch points	Сбросить точки высоты
+App.Vibrato	Vibrato	Вибрато
+App.Standard	Standard	Стандартное
+App.PreparingKeyboardPreview	Preparing keyboard voice preview…	Подготовка голосового предпросмотра клавиатуры…
+App.KeyboardPreview	Keyboard voice preview: {}	Предпросмотр голоса клавиатуры: {}
+App.KeyboardPreviewStopped	Keyboard voice preview worker stopped unexpectedly	Фоновый предпросмотр голоса клавиатуры неожиданно остановился
+App.FileLoaderStopped	File loading worker stopped unexpectedly	Фоновый загрузчик файлов неожиданно остановился
+App.WaitCurrentFile	Wait for the current file to finish loading	Дождитесь окончания загрузки текущего файла
+App.LoadingFile	Loading {}…	Загрузка {}…
+App.CouldNotLoad	Could not load {}: {}	Не удалось загрузить {}: {}
+App.CouldNotSaveProject	Could not save project: {}	Не удалось сохранить проект: {}
+App.ProjectSaved	Project saved	Проект сохранён
+App.NoExporter	No exporter is registered for .{}	Экспортёр для .{} не зарегистрирован
+App.CouldNotExport	Could not export {}: {}	Не удалось экспортировать {}: {}
+App.ExportedTo	{} exported to {}	{} экспортирован в {}
+App.UntitledLoid	Untitled.loid	Без названия.loid
+App.FreeloidLoidProject	Freeloid+ project	Проект Freeloid+
+App.SupportedProjectFormats	Supported project formats	Поддерживаемые форматы проектов
+App.AudioAndVideo	Audio and video	Аудио и видео
+App.AllFiles	All files	Все файлы
+App.WavAudio	WAV audio	Аудио WAV
+App.WavOutputPath	WAV output path	Путь к выходному WAV-файлу
+App.ChooseOutputFile	Choose output file	Выбрать выходной файл
+App.BounceToFiles	Bounce to files	Экспорт в файл
+App.BouncingTracks	Bouncing selected tracks…	Экспорт выбранных дорожек…
+App.ChooseWavFirst	Choose a WAV output path first	Сначала выберите путь к выходному WAV-файлу
+App.SelectTrackToBounce	Select at least one track to bounce	Выберите хотя бы одну дорожку для экспорта
+App.OutputFile	Output file	Выходной файл
+App.TracksInMix	Tracks in mix	Дорожки в миксе
+App.RenderingWavNote	Rendering phrases and writing the WAV mix…	Рендеринг фраз и запись WAV-микса…
+App.CachedPhrasesNote	Cached phrases advance as soon as they are reused.	Сохранённые в кэше фразы воспроизводятся сразу при повторном использовании.
+App.ExportOneWav	Export one WAV · {} tracks	Экспортировать один WAV · дорожек: {}
+App.WavExportedTo	WAV exported to {}	WAV экспортирован в {}
+App.WavExportFailed	WAV export failed: {}	Ошибка экспорта WAV: {}
+App.BounceWorkerStopped	Bounce worker stopped unexpectedly	Фоновый экспорт неожиданно остановился
+App.WaitBounce	Wait for the current bounce to finish	Дождитесь окончания текущего экспорта
+App.ImportAudio	Import audio	Импорт аудио
+App.AudioFallbackName	Audio	Аудио
+App.AudioPartImported	Imported audio part {}	Импортирован аудиофрагмент {}
+App.AddedTracksStatus	{} {} {} tracks	{} {} {} дорожек
+App.OpenedStatus	Opened	Открыто
+App.AddedStatus	Added	Добавлено
+App.MidiLabel	MIDI	MIDI
+App.ImportedLabel	imported	импортированные треки
+App.TrackDefaultName	Track {}	Дорожка {}
+App.TrackDefaultNameIndexed	Track {track_number}	Дорожка {track_number}
+App.PartDefaultName	Part {}	Партия {}
+App.AudioTrack	Audio track	Аудиотрек
+App.NewTrack	New track	Новая дорожка
+App.DeleteAudioPart	Delete audio part	Удалить аудиофрагмент
+App.DuplicatePart	Duplicate part	Дублировать партию
+App.DeletePart	Delete part	Удалить партию
+App.SelectSingerFallback	Select singer	Выбрать певца
+App.MuteShort	M	Б
+App.SoloShort	S	С
+App.VolumeShort	VOL	ГРОМ
+App.PanShort	PAN	ПАН
+App.MissingPart	[Missing]	[Нет файла]
+App.All	All	Все
+App.None	None	Нет
+App.QueuedDropped	Queued {} dropped file(s)	В очереди отброшено файлов: {}
+App.TracksStatus	{} {} (tracks: {})	{}: {} (дорожек: {})
+Banks.Progress	{stage}: {completed}/{total}	{stage}: {completed} из {total}
+Stage.IndexingSamples	Indexing samples and voicebank metadata	Индексация сэмплов и метаданных голосовых баз
+Stage.IndexingVoicebanks	Indexing voicebanks	Индексация голосовых баз
+Stage.AlreadyInstalled	Voicebank already installed	Голосовая база уже установлена
+Stage.VoicebankInstalled	Voicebank installed	Голосовая база установлена
+Stage.IndexingSynthV	Indexing SynthV voices	Индексация голосов SynthV
+Stage.InstallingSynthV	Installing SynthV voice	Установка голоса SynthV
+Stage.IndexingV6	Indexing VOCALOID6 voices	Индексация голосов VOCALOID6
+Stage.InstallingV6	Installing VOCALOID6 voicebank	Установка голосовой базы VOCALOID6
+Main.WindowTitle	Freeloid+ — {}	Freeloid+ — проект «{}»
+App.Default	Default	По умолчанию
+App.AudioTrackNoSinger	Audio tracks cannot have a singer or voice engine	Аудиодорожке нельзя назначить певца или голосовой движок
+Piano.VibLength	Length %	Длина, %
+Piano.VibPeriod	Period ms	Период, мс
+Piano.VibDepth	Depth ct	Глубина, центы
+Piano.VibIn	In %	Вход, %
+Piano.VibOut	Out %	Выход, %
+Piano.VibShift	Shift %	Сдвиг, %
+Piano.VibDrift	Drift %	Дрейф, %
+Piano.VibVolumeLink	Volume link %	Связь с громкостью, %
+Expr.VibratoShort	VIB	ВИБ

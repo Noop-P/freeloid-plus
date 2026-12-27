@@ -1,0 +1,35 @@
+Err.NoContainer	No container registered for .{}	Контейнер для формата .{} не зарегистрирован
+Err.XmlUnterminatedComment	Unterminated XML comment	Незакрытый XML-комментарий
+Err.XmlUnterminatedCdata	Unterminated XML CDATA section	Незакрытый раздел CDATA в XML
+Err.XmlUnterminatedTag	Unterminated XML tag	Незакрытый XML-тег
+Err.XmlUnexpectedClosingTag	Unexpected XML closing tag	Неожиданный закрывающий XML-тег
+Err.XmlMismatchedClosingTag	Mismatched XML closing tag: {}	Несовпадающий закрывающий XML-тег: {}
+Err.XmlEmptyElementName	Empty XML element name	Пустое имя XML-элемента
+Err.XmlUnclosedElement	Unclosed XML element	Незакрытый XML-элемент
+Err.NoNotesToExport	Project contains no notes to export as {}	В проекте нет нот для экспорта в формат {}
+Err.MusicXmlOverlap	MusicXML notes overlap in track '{}'	Ноты MusicXML перекрываются в дорожке «{}»
+Err.CcsMeter	CCS could not resolve meter at bar {}	Не удалось определить размер такта {} при экспорте CCS
+Err.PpsfMissing	PPSF archive has no ppsf.json: {}	В архиве PPSF нет файла ppsf.json: {}
+Err.UfdataNoNotes	UFData file contains no notes	Файл UFData не содержит нот
+Err.VprNoNotes	VPR file contains no notes	Файл VPR не содержит нот
+Err.S5pNoNotes	S5P file contains no notes	Файл S5P не содержит нот
+Err.VoisonaValueTree	Corrupt VoiSona ValueTree	Повреждённое дерево значений VoiSona
+Err.VoisonaInteger	Corrupt VoiSona integer	Повреждённое целое число VoiSona
+Err.VoisonaProperty	Corrupt VoiSona property	Повреждённое свойство VoiSona
+Err.VoisonaInt	Corrupt VoiSona int	Повреждённое целое VoiSona
+Err.VoisonaDouble	Corrupt VoiSona double	Повреждённое дробное число VoiSona
+Err.VoisonaInt64	Corrupt VoiSona int64	Повреждённое 64-битное целое VoiSona
+Err.VoisonaPropertyCount	Corrupt VoiSona property count	Повреждённый счётчик свойств VoiSona
+Err.VoisonaChildCount	Corrupt VoiSona child count	Повреждённый счётчик дочерних элементов VoiSona
+Err.NotVoisonaProject	Not a VoiSona .tssln project	Файл не является проектом VoiSona .tssln
+Err.InvalidVoisonaPluginData	Invalid VoiSona plugin data	Повреждённые данные плагина VoiSona
+Err.VspxProjectNotFound	Project not found in .vspx file	В файле .vspx не найден проект
+Err.NoVoicebankSelected	No voicebank selected	Голос не выбран
+Err.KeyboardPreviewUnsupported	{} does not support keyboard preview	{} не поддерживает предпросмотр с клавиатуры
+Err.NoVoiceSettings	{} does not expose voice settings	{} не поддерживает настройки голоса
+Err.SynthVNote	SynthV note {}: {}	Ошибка параметров ноты SynthV {}: {}
+Err.WorldlinePhrase	Worldline phrase: {}	Ошибка построения кривой Worldline: {}
+Err.AudioNoTrack	Audio file contains no audio track	В аудиофайле нет звуковой дорожки
+App.BpmSuffix	 BPM	 уд/мин
+App.MillisecondsSuffix	 ms	 мс
+App.CentsSuffixAlt	 ct	 ц

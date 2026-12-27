@@ -1,0 +1,23 @@
+Mode.PitchAssistToggle	Auto-Assist: pitch curves on notes	Авто-помощник: питч-кривые на нотах
+Mode.PitchAssistShort	Auto-Assist	Авто-помощник
+Mode.PitchAssistTip	Automatically moves the yellow pitch curves onto their notes, no matter how far they were shifted.	Автоматически возвращает жёлтые питч-волны на ноты, как бы далеко они ни были смещены.
+Mode.PitchAssistApplied	Pitch curves aligned to notes: {}	Питч-кривые выровнены по нотам: {}
+Mode.PitchAssistNothing	All pitch curves are already on their notes	Все питч-кривые уже на своих нотах
+Mode.PitchAssistEnabled	Auto-Assist enabled: yellow pitch curves will follow notes	Авто-помощник включён: жёлтые питч-кривые будут следовать за нотами
+Mode.PitchAssistDisabled	Auto-Assist disabled	Авто-помощник выключен
+DataSafety.UnsavedTitle	Unsaved changes	Несохранённые изменения
+DataSafety.UnsavedBody	The project "{}" has unsaved changes. Save them before continuing?	В проекте «{}» есть несохранённые изменения. Сохранить их перед продолжением?
+DataSafety.Save	Save	Сохранить
+DataSafety.Discard	Don't save	Не сохранять
+DataSafety.RecoveryTitle	Crash recovery	Восстановление после сбоя
+DataSafety.RecoveryBody	Freeloid+ did not close normally last time. Restore the autosaved project "{}"?	В прошлый раз Freeloid+ завершился некорректно. Восстановить автоматически сохранённый проект «{}»?
+DataSafety.Restore	Restore project	Восстановить проект
+DataSafety.StartNew	Start new project	Начать новый проект
+DataSafety.ContinueTitle	Continue last project?	Продолжить последний проект?
+DataSafety.ContinueBody	Continue working on "{}"?	Продолжить работу над проектом «{}»?
+DataSafety.Continue	Continue	Продолжить
+DataSafety.AutosaveFailed	Autosave failed: {}	Не удалось выполнить автосохранение: {}
+DataSafety.RecoveryFailed	Could not restore the autosaved project: {}	Не удалось восстановить автосохранённый проект: {}
+DataSafety.RestoredStatus	Project restored from autosave: {}	Проект восстановлен из автосохранения: {}
+DataSafety.Untitled	Untitled	Без названия
+DataSafety.LastSavedPath	File: {}	Файл: {}

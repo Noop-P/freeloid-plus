@@ -1,0 +1,41 @@
+Mode.Ez	EZ mode	EZ-режим
+Mode.Pro	Pro mode	Pro-режим
+Mode.SwitchToEz	Switch to EZ mode	Включить EZ-режим
+Mode.SwitchToPro	Switch to Pro mode	Вернуться в Pro-режим
+Mode.SwitchToEzTip	Simple mode for beginners and children: only basic editing tools are shown	Простой режим для новичков и детей: показаны только основные инструменты
+Mode.SwitchToProTip	Return to Pro mode and restore your advanced view settings	Вернуться в Pro-режим и восстановить расширенные настройки вида
+Mode.EzEnabledStatus	EZ mode enabled. Pro settings are saved separately.	Включён EZ-режим. Настройки Pro сохранены отдельно.
+Mode.ProEnabledStatus	Pro mode enabled. Your advanced settings have been restored.	Включён Pro-режим. Расширенные настройки восстановлены.
+Mode.SaveFailed	Could not save interface settings: {}	Не удалось сохранить настройки интерфейса: {}
+Mode.LoadFailed	Interface settings are damaged, defaults are used: {}	Настройки интерфейса повреждены, используются значения по умолчанию: {}
+Mode.EzHint	Simple mode: choose a note to edit its syllable, pitch and length. Double-click an empty place to add a note.	Простой режим: выберите ноту, чтобы изменить слог, высоту и длину. Двойной щелчок по пустому месту добавит ноту.
+Mode.EzInspectorHint	Simple mode shows only basic settings. Switch to Pro mode for phonemes, vibrato and expressions.	В простом режиме показаны только основные настройки. Фонемы, вибрато и параметры доступны в Pro-режиме.
+Mode.GoPro	Open Pro mode	Открыть Pro-режим
+Mode.EzShowAdvanced	Voice settings	Настройки голоса
+Lyrics.MenuDemo	Syllables and transliteration (demo)…	Слоги и транслитерация (демо)…
+Lyrics.WindowTitle	Syllables and transliteration — demo	Слоги и транслитерация — демо
+Lyrics.InputLabel	Source text	Исходный текст
+Lyrics.InputHint	For example: Kasane Teto or привет	Например: Kasane Teto или привет
+Lyrics.TransliterationLabel	Latin transliteration	Транслитерация в латиницу
+Lyrics.SyllablesLabel	Syllables (can be edited manually)	Слоги (можно исправить вручную)
+Lyrics.SplitButton	Split into syllables	Разбить на слоги
+Lyrics.TransliterateButton	Transliterate	Транслитерировать
+Lyrics.ApplySelected	Apply to selected notes	Применить к выбранным нотам
+Lyrics.ApplyAll	Apply to all notes of the part	Применить ко всем нотам партии
+Lyrics.ApplyHint	Syllables are assigned to notes in order. Extra syllables are not applied; remaining notes keep their text.	Слоги назначаются нотам по порядку. Лишние слоги не применяются; оставшиеся ноты сохраняют свой текст.
+Lyrics.Applied	Syllables applied: {} of {} notes	Слогов применено: {} из {} нот
+Lyrics.NoNotes	There are no notes in the current part to assign syllables to.	В текущей партии нет нот для назначения слогов.
+Lyrics.EmptyInput	Enter text to split into syllables.	Введите текст для разбиения на слоги.
+Lyrics.NoSyllables	Could not get syllables from the entered text.	Не удалось получить слоги из введённого текста.
+Lyrics.MoreThanNotes	More syllables than notes ({} > {}): the first {} were applied.	Слогов больше, чем нот ({} > {}): применены первые {}.
+Lyrics.ManualNote	You can edit the syllable line before applying, and then correct any syllable in the note inspector.	Строку слогов можно отредактировать перед применением, а затем исправить слог в инспекторе ноты.
+Lyrics.Limitations	Demo heuristic: no stress or dictionary; complex loanwords, English reading rules and consonant softness are not considered.	Демо-эвристика: без ударений и словаря; сложные заимствования, правила чтения английского и мягкость согласных не учитываются.
+Lyrics.SyllableCount	Syllables: {}	Слогов: {}
+Lyrics.PreviewPrefix	Syllables: {}	Слоги: {}
+Lyrics.SettingsSectionLyrics	Lyrics demo	Демо-модуль слогов
+Piano.SyllableLabelLyric	Lyric	Слог
+Piano.PreviewSyllable	Preview: {}	Предпросмотр: {}
+Piano.EditLyricHint	Type a syllable and press Enter. Tab moves to the next note.	Введите слог и нажмите Enter. Tab переходит к следующей ноте.
+Format.FreeloidProject	Freeloid+ Project	Проект Freeloid+
+App.MenuLyricsTip	Lyrics tools: syllables and transliteration demo	Инструменты текста: демо-разбиение на слоги и транслитерация
+App.SyllablePreviewTitle	Syllable preview	Предпросмотр слога
