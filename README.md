@@ -26,7 +26,7 @@
 </p>
 
 > [!NOTE]
-> **Freeloid+** is a community fork of [Freeloid](https://github.com/irratium/freeloid).
+> **Freeloid+** is a fork [Freeloid](https://github.com/irratium/freeloid) by one of the developers of Freeloid
 > The README below was taken from the original repository [irratium/freeloid](https://github.com/irratium/freeloid)
 > and edited for this fork. Fork repository: [Noop-P/freeloid-plus](https://github.com/Noop-P/freeloid-plus).
 > Freeloid+ keeps the upstream `.loid` project format and the existing Freeloid data directories, so projects and installed voicebanks remain compatible.
@@ -42,7 +42,7 @@
 
 ## Overview
 
-**Freeloid+** is a community fork of Freeloid — a free, open-source desktop vocal synthesizer and piano-roll arrangement editor written in Rust. It brings **UTAU**, **Synthesizer V**, and **VOCALOID6** together in one native workspace: import vocal projects, arrange parts and audio, shape lyrics, phonemes, pitch, vibrato and expression curves, play the engine-rendered keyboard, and bounce a finished mix — without external resampler executables, DLLs, or renderer subprocesses.
+**Freeloid+** is a fork [Freeloid](https://github.com/irratium/freeloid) by one of the developers of Freeloid  — a free, open-source desktop vocal synthesizer and piano-roll arrangement editor written in Rust. It brings **UTAU**, **Synthesizer V**, and **VOCALOID6** together in one native workspace: import vocal projects, arrange parts and audio, shape lyrics, phonemes, pitch, vibrato and expression curves, play the engine-rendered keyboard, and bounce a finished mix — without external resampler executables, DLLs, or renderer subprocesses.
 
 Designed for speed and a familiar editor workflow inspired by [OpenUtau](https://github.com/openutau/OpenUtau), Freeloid+ streams phrase rendering on background workers, keeps hot caches bounded, and updates the mix live while you edit. Whether you are tuning a UTAU voicebank, writing for a Synthesizer V voice, or working with VOCALOID6 packages, everything stays inside a single desktop application.
 
